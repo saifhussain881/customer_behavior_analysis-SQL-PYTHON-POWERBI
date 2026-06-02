@@ -11,5 +11,5 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 ✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+✅ Report and Presentation: A clear project report summarizing  key findings and business recommendations. Prepared a presentation that visually communicates insights and actionable recommendations to stakeholders.
 
